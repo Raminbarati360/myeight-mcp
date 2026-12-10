@@ -1,12 +1,12 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.raminbarati360/myeight-mcp-seo",
-  "displayName": "EIGHT SEO MCP (Persian)",
+  "title": "EIGHT SEO MCP (Persian)",
   "description": "Production remote SEO MCP server by EIGHT (myeight.digital): live technical audits of any URL, Persian meta generation inside the 60/120-155 limits, JSON-LD schema for common types, keyword clustering, AI-crawler & llms.txt (GEO) checks, sitemap, redirect and readability diagnostics. 17 real tools over MCP Streamable HTTP, no API key required. Persian outputs.",
   "version": "2.0.0",
   "remotes": [
     {
-      "type": "url",
+      "type": "streamable-http",
       "url": "https://myeight.digital/mcp/seo/mcp"
     }
   ],

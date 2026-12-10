@@ -1,12 +1,12 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.raminbarati360/myeight-mcp-design",
-  "displayName": "EIGHT Design MCP (Persian)",
+  "title": "EIGHT Design MCP (Persian)",
   "description": "Production remote web-design MCP server by EIGHT (myeight.digital): tariff-based project estimates, stack recommendations, brand design tokens, Persian RTL and accessibility (WCAG) checklists, real contrast-ratio math, modular type scales, 60-30-10 palette builder and spacing tokens. 15 real tools over MCP Streamable HTTP, no API key required. Bridges to the EIGHT SEO server for meta, audits and landing packs. Persian outputs.",
   "version": "2.0.0",
   "remotes": [
     {
-      "type": "url",
+      "type": "streamable-http",
       "url": "https://myeight.digital/mcp/design/mcp"
     }
   ],
