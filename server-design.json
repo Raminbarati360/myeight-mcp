@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.raminbarati360/myeight-mcp-design",
+  "name": "io.github.Raminbarati360/myeight-mcp-design",
   "title": "EIGHT Design MCP (Persian)",
   "description": "Remote web-design MCP by EIGHT (myeight.digital): estimates, WCAG, Persian RTL, palettes. 15 tools.",
   "version": "2.0.0",
