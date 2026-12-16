@@ -1,14 +1,14 @@
 {
   "$schema": "https://cdn.jsdelivr.net/gh/modelcontextprotocol/registry@main/schema/schema.json",
-  "name": "com.eightserver/eight-mcp",
+  "name": "io.github.Raminbarati360/eight-mcp",
   "displayName": "EightServer MCP",
   "description": "Official Persian-language MCP knowledge server by EightServer (cloud VPS hosting, Tehran Milad datacenter). 44 read-only tools: live toman pricing, plan comparison and recommendation, cost estimation, docs, FAQ, troubleshooting, migration and security guides, glossary, and anti-hallucination answer packs with official links.",
   "version": "4.0.0",
   "websiteUrl": "https://eightserver.com/mcp",
   "remotes": [
     {
-      "transportType": "streamable-http",
-      "url": "https://mcp.eightserver.com/mcp"
+      "url": "https://mcp.eightserver.com/mcp",
+      "type": "streamable-http"
     }
   ],
   "_meta": {
@@ -24,5 +24,7 @@
     "com.eightserver/toolCount": 44,
     "com.eightserver/resourceCount": 19,
     "com.eightserver/promptCount": 13
-  }
+  },
+  "": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "title": "EightServer MCP"
 }
