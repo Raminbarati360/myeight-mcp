@@ -1,0 +1,28 @@
+{
+  "$schema": "https://cdn.jsdelivr.net/gh/modelcontextprotocol/registry@main/schema/schema.json",
+  "name": "com.eightserver/eight-mcp",
+  "displayName": "EightServer MCP",
+  "description": "Official Persian-language MCP knowledge server by EightServer (cloud VPS hosting, Tehran Milad datacenter). 44 read-only tools: live toman pricing, plan comparison and recommendation, cost estimation, docs, FAQ, troubleshooting, migration and security guides, glossary, and anti-hallucination answer packs with official links.",
+  "version": "4.0.0",
+  "websiteUrl": "https://eightserver.com/mcp",
+  "remotes": [
+    {
+      "transportType": "streamable-http",
+      "url": "https://mcp.eightserver.com/mcp"
+    }
+  ],
+  "_meta": {
+    "com.eightserver/brandFa": "ایت‌سرور",
+    "com.eightserver/language": "fa",
+    "com.eightserver/landingPage": "https://eightserver.com/mcp",
+    "com.eightserver/docsPage": "https://eightserver.com/docs/mcp",
+    "com.eightserver/healthEndpoint": "https://mcp.eightserver.com/health",
+    "com.eightserver/rateLimit": "30 requests/min per IP",
+    "com.eightserver/access": "public read-only, no API key required",
+    "com.eightserver/serverVersion": "4.0",
+    "com.eightserver/corpusVersion": "daafd2f7db423693",
+    "com.eightserver/toolCount": 44,
+    "com.eightserver/resourceCount": 19,
+    "com.eightserver/promptCount": 13
+  }
+}
