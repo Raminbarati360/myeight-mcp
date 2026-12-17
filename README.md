@@ -72,7 +72,8 @@ official links to eightserver.com pages.
 ## Registry & directory materials
 
 - [`server.json`](server.json) — official MCP Registry schema, v4.0.0
-  (namespace `com.eightserver/eight-mcp`)
+- ✅ Officially listed (ACTIVE) in the official MCP Registry: io.github.Raminbarati360/eight-mcp@4.0.0 — remote https://mcp.eightserver.com/mcp (published 2026-12-16).
+  (namespace `io.github.Raminbarati360/eight-mcp`)
 - [`smithery.yaml`](smithery.yaml) — Smithery manifest (remote-only, no stdio container)
 
 ## Links
