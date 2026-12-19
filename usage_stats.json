@@ -1,10 +1,10 @@
 {
  "since": "2026-12-13T21:38:43Z",
- "updated": "2026-12-19T18:00:01Z",
+ "updated": "2026-12-19T18:05:01Z",
  "privacy": "counts only; no queries, no user data",
  "counts": {
-  "initialize": 2753,
-  "tools/list": 928,
+  "initialize": 2754,
+  "tools/list": 929,
   "tools/call:compare_services": 7,
   "tools/call:estimate_stack_cost": 6,
   "tools/call:self_health": 6,
