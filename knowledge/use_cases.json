@@ -1,0 +1,186 @@
+{
+  "version": "3.0",
+  "updated": "2026-12-13",
+  "note": "کارت‌های کاربرد عملی بر پایهٔ داده‌های رسمی ایت‌سرور؛ هر کارت فقط به پلن‌ها، راهنماها و لینک‌های رسمی ارجاع می‌دهد.",
+  "cases": [
+    {
+      "id": "telegram-bot",
+      "title": "ربات تلگرام و اتوماسیون سبک",
+      "keywords": ["ربات", "بات", "bot", "تلگرام", "telegram", "اتوماسیون", "automation", "بیلبورد"],
+      "plan": "C-Basic",
+      "why": "ربات و اتوماسیون‌های سبک با مصرف ثابت روی C-Basic با ۱vCPU و ۲ گیگابایت رم به‌صورت پایدار اجرا می‌شوند و اقتصادی‌ترین شروع است.",
+      "first_steps": [
+        "سفارش پلن C-Basic و تحویل خودکار زیر ۵ دقیقه پس از پرداخت ریالی",
+        "ورود به پنل کاربری و مشاهدهٔ IP عمومی و اطلاعات ورود سرور",
+        "ثبت کلید عمومی SSH و اتصال امن بدون رمز عبور",
+        "فعال‌سازی فایروال و اجرای ربات با systemd تا پس از ری‌استارت بالا بماند"
+      ],
+      "guide_key": "first-server",
+      "links": [
+        ["صفحهٔ محصول C-Basic", "https://eightserver.com/product/vps-c-basic"],
+        ["مستندات ایت‌سرور", "https://eightserver.com/docs/"]
+      ]
+    },
+    {
+      "id": "wordpress-site",
+      "title": "سایت وردپرسی سریع روی NVMe",
+      "keywords": ["وردپرس", "wordpress", "سایت", "وبلاگ", "blog", "فرود", "landing"],
+      "plan": "C-Standard",
+      "why": "وردپرس با چند افزونه و کش روی C-Standard با ۲vCPU و ۴ گیگابایت رم و دیسک NVMe تعادل خوبی بین هزینه و سرعت می‌دهد.",
+      "first_steps": [
+        "سفارش C-Standard و اتصال دامنه با رکوردهای DNS",
+        "نصب وب‌سرور و گواهی SSL",
+        "نصب وردپرس و تنظیم کش",
+        "برنامهٔ بکاپ خودکار روزانه خارج از سرور"
+      ],
+      "guide_key": "wordpress",
+      "links": [
+        ["صفحهٔ محصول C-Standard", "https://eightserver.com/product/vps-c-standard"],
+        ["راهنمای وردپرس در مستندات", "https://eightserver.com/docs/"]
+      ]
+    },
+    {
+      "id": "woocommerce-shop",
+      "title": "فروشگاه ووکامرس با ترافیک واقعی",
+      "keywords": ["فروشگاه", "shop", "ووکامرس", "woocommerce", "تجارت", "ecommerce", "پرداخت"],
+      "plan": "C-Advanced",
+      "why": "فروشگاه فعال با دیتابیس پرترافیک و پرداخت به منابع بالاتر و IOPS دیسک NVMe نیاز دارد؛ C-Advanced با ۴vCPU و ۸ گیگابایت رم نقطهٔ شروع معقول است.",
+      "first_steps": [
+        "سفارش C-Advanced و انتقال یا نصب تازهٔ ووکامرس",
+        "بهینه‌سازی دیتابیس و فعال‌سازی کش اشیاء",
+        "تنظیم CDN و محدودسازی درخواست‌های سنگین",
+        "پایش منابع و هشدار مصرف با راهنمای پایش"
+      ],
+      "guide_key": "wordpress",
+      "links": [
+        ["صفحهٔ محصول C-Advanced", "https://eightserver.com/product/vps-c-advanced"],
+        ["مقایسهٔ رسمی پلن‌ها", "https://eightserver.com/buy/compare-plans"]
+      ]
+    },
+    {
+      "id": "ai-rag",
+      "title": "دستیار هوش مصنوعی و استنتاج RAG",
+      "keywords": ["هوش مصنوعی", "ai", "llm", "مدل", "rag", "وکتور", "embedding", "دستیار", "ایجنت", "agent"],
+      "plan": "C-Pre-Pro",
+      "why": "استنتاج مدل و جست‌وجوی برداری پرمصرف است؛ C-Pre-Pro (پریمیوم) با ۶vCPU و ۱۲ گیگابایت رم پاسخ پایدارتر و تأخیر کمتری می‌دهد.",
+      "first_steps": [
+        "سفارش C-Pre-Pro برای منابع پریمیوم",
+        "اجرای سرویس‌ها با داکر و جدا کردن دیتابیس برداری",
+        "اتصال ایجنت به سرور ام‌سی‌پی ایت‌سرور برای دادهٔ رسمی",
+        "پایش مصرف منابع و مقیاس‌دهی در صورت نیاز"
+      ],
+      "guide_key": "docker",
+      "links": [
+        ["صفحهٔ محصول C-Pre-Pro (پریمیوم)", "https://eightserver.com/product/vps-c-premium"],
+        ["مقالهٔ ایجنت‌ها و زیرساخت", "https://eightserver.com/mcp/mcp-agents-infra"],
+        ["هاب ام‌سی‌پی ایت‌سرور", "https://eightserver.com/mcp/"]
+      ]
+    },
+    {
+      "id": "game-server",
+      "title": "سرور بازی",
+      "keywords": ["بازی", "game", "minecraft", "مایکرافت", "سرور بازی"],
+      "plan": "C-Advanced",
+      "why": "سرور بازی به پردازنده و رم اختصاصی حساس است؛ C-Advanced با ۴vCPU و ۸ گیگابایت رم شروع معقولی است و در صورت رشد می‌توان پلن را ارتقا داد.",
+      "first_steps": [
+        "سفارش C-Advanced و نصب جاوای مناسب یا موتور بازی",
+        "باز کردن فقط پورت‌های لازم در فایروال",
+        "تنظیم بکاپ منظم دنیای بازی",
+        "پایش تأخیر و مصرف رم بازیکنان فعال"
+      ],
+      "guide_key": "firewall",
+      "links": [
+        ["صفحهٔ محصول C-Advanced", "https://eightserver.com/product/vps-c-advanced"]
+      ]
+    },
+    {
+      "id": "trading-bot",
+      "title": "ربات معامله و اتوماسیون مالی",
+      "keywords": ["معامله", "ترید", "trading", "ربات معامله", "فینچ"],
+      "plan": "C-Standard",
+      "why": "ربات معامله به پایداری و تأخیر کم حساس است؛ C-Standard در دیتاسنتر میلاد تهران با تأخیر کم برای کاربران ایران پاسخ می‌دهد.",
+      "first_steps": [
+        "سفارش C-Standard و اتصال با کلید SSH",
+        "نگهداری کلیدهای معامله فقط در مدیر اسرار؛ هرگز در کد یا لاگ",
+        "اجرای ربات با systemd و ری‌استارت خودکار",
+        "پایش تأخیر و ثبت لاگ معاملات برای بازبینی"
+      ],
+      "guide_key": "monitoring",
+      "links": [
+        ["صفحهٔ محصول C-Standard", "https://eightserver.com/product/vps-c-standard"],
+        ["چک‌لیست امنیت سرور", "https://eightserver.com/blog/server-security-checklist"]
+      ]
+    },
+    {
+      "id": "docs-search-saas",
+      "title": "سرویس جست‌وجوی اسناد و RAG داخلی",
+      "keywords": ["جست وجو", "جست‌وجو", "search", "سند", "ایندکس", "rag", "اسناد"],
+      "plan": "C-Standard",
+      "why": "سرویس جست‌وجوی اسناد ایت‌سرور ایندکس و پرس‌وجوی برداری را از طریق API می‌دهد؛ یک سرور C-Standard برای اپلیکیشن سمت شما کافی است.",
+      "first_steps": [
+        "سفارش C-Standard و دریافت توکن API از پنل",
+        "ساخت ایندکس با API جست‌وجوی اسناد",
+        "ارسال اسناد با bulk و پرس‌وجو از اپلیکیشن",
+        "ذخیرهٔ فایل‌های حجیم در فضای ابری S3 با rclone"
+      ],
+      "guide_key": "docs-search",
+      "links": [
+        ["مستندات جست‌وجوی اسناد", "https://eightserver.com/docs/search/"],
+        ["شروع سریع API", "https://eightserver.com/docs/quickstart/"]
+      ]
+    },
+    {
+      "id": "dev-test",
+      "title": "محیط تست، یادگیری و توسعه",
+      "keywords": ["آزمایش", "تست", "dev", "development", "دانشجویی", "یادگیری", "prozhe"],
+      "plan": "C-Basic",
+      "why": "برای تست و یادگیری، شروع اقتصادی C-Basic بهترین انتخاب است؛ هر وقت پروژه رشد کرد به پلن بالاتر ارتقا می‌دهید.",
+      "first_steps": [
+        "سفارش C-Basic و اتصال SSH",
+        "اجرای کانتینرهای آزمایشی با داکر",
+        "ثبت تنظیمات در مخزن کد برای نصب مجدد سریع در صورت خرابی",
+        "بعد از رشد پروژه، ارتقا به C-Standard"
+      ],
+      "guide_key": "docker",
+      "links": [
+        ["صفحهٔ محصول C-Basic", "https://eightserver.com/product/vps-c-basic"]
+      ]
+    },
+    {
+      "id": "agency-multisite",
+      "title": "آژانس و چند سایت هم‌زمان",
+      "keywords": ["آژانس", "agency", "چند سایت", "پرترافیک", "بازدید بالا", "high traffic"],
+      "plan": "C-Pre-Pro",
+      "why": "چند پروژهٔ هم‌زمان و بازدید بالا منابع پریمیوم می‌خواهد؛ C-Pre-Pro با ۶vCPU و ۱۲ گیگابایت رم و ۱۵۰ گیگابایت NVMe بار چند سایت را تحمل می‌کند.",
+      "first_steps": [
+        "سفارش C-Pre-Pro و جداسازی سایت‌ها با کانتینر یا وب‌سرور چندمستاجری",
+        "پیکربندی وب‌سرور و SSL برای همهٔ دامنه‌ها",
+        "بکاپ خودکار و آزمایش‌شده برای همهٔ پروژه‌ها",
+        "پایش منابع و هشدار پیش از اشباع"
+      ],
+      "guide_key": "monitoring",
+      "links": [
+        ["صفحهٔ محصول C-Pre-Pro (پریمیوم)", "https://eightserver.com/product/vps-c-premium"]
+      ]
+    },
+    {
+      "id": "backup-storage",
+      "title": "آرشیو و بکاپ ابری با S3",
+      "keywords": ["بکاپ", "backup", "پشتیبان", "آرشیو", "s3", "باکت", "storage", "ذخیره"],
+      "plan": "C-Basic",
+      "why": "برای بکاپ‌گیری می‌توان یک سرور کوچک C-Basic را برای هماهنگی اجرا کرد و حجم اصلی را در فضای ابری S3 ایت‌سرور نگه داشت؛ سازگار با ابزارهای S3.",
+      "first_steps": [
+        "سفارش فضای ابری S3 متناسب با حجم داده",
+        "ساخت باکت و کلیدهای ذخیره‌سازی از پنل",
+        "پیکربندی rclone با endpoint سازگار با S3",
+        "زمان‌بندی بکاپ خودکار و آزمون بازیابی دوره‌ای"
+      ],
+      "guide_key": "rclone",
+      "links": [
+        ["فضای ابری S3 — ۱۰ گیگابایت", "https://eightserver.com/product/s3-10g"],
+        ["فضای ذخیره‌سازی ابری S3", "https://eightserver.com/product/cloud-s3-storage"],
+        ["راهنمای بکاپ", "https://eightserver.com/docs/"]
+      ]
+    }
+  ]
+}

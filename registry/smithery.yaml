@@ -1,0 +1,21 @@
+# Smithery manifest — eight-mcp (EightServer)
+# NOTE: this server is REMOTE-ONLY (streamable HTTP). No stdio/container deployment.
+# Smithery directory listing for remote servers is created via the submit form:
+# https://smithery.ai  ->  submit server URL below with a GitHub account.
+name: eight-mcp
+displayName: EightServer MCP
+description: >
+  Official Persian-language MCP knowledge server by EightServer (cloud VPS hosting, Tehran Milad datacenter). 44 read-only tools: live toman pricing, plan comparison and recommendation, cost estimation, docs, FAQ, troubleshooting, migration and security guides, glossary, and anti-hallucination answer packs with official links.
+source: closed
+remote:
+  url: https://mcp.eightserver.com/mcp
+  transportType: streamable-http
+metadata:
+  brand: ایت‌سرور / EightServer
+  language: fa
+  website: https://eightserver.com/mcp
+  docs: https://eightserver.com/docs/mcp
+  rateLimit: 30 requests/min per IP
+  access: public read-only (no key)
+  tools: 44
+  version: 4.0.0

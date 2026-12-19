@@ -1,0 +1,25 @@
+{
+ "infra": {
+  "datacenter": "دیتاسنتر میلاد تهران",
+  "disk_note": "دیسک NVMe در همهٔ پلن‌های C؛ IOPS بالا و تأخیر پایین برای دیتابیس و اپلیکیشن",
+  "sla": "۹۹.۹٪ آپ‌تایم",
+  "delivery": "تحویل خودکار زیر ۵ دقیقه پس از پرداخت",
+  "payment": "پرداخت ریالی با فاکتور رسمی؛ بدون نیاز به کارت ارزی",
+  "support": "تیکت پشتیبانی فارسی ۲۴/۷"
+ },
+ "mcp": {
+  "endpoint": "https://mcp.eightserver.com/mcp",
+  "health": "https://mcp.eightserver.com/health",
+  "landing": "https://eightserver.com/mcp/",
+  "transport": "Streamable HTTP",
+  "auth": "عمومی و فقط‌خواندنی؛ بدون توکن",
+  "rate_limit": "۳۰ درخواست در دقیقه برای هر IP (سقف nginx، پایداری سرویس)",
+  "server_version": "4.0",
+  "tools_count": 44,
+  "resources_count": 19,
+  "prompts_count": 13,
+  "registry": "io.github.Raminbarati360/eight-mcp@4.0.0",
+  "registry_query": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Raminbarati360",
+  "registry_status": "officially listed (ACTIVE)"
+ }
+}

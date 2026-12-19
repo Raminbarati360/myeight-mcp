@@ -1,0 +1,74 @@
+{
+ "versions": [
+  {
+   "version": "1.0",
+   "date": "2026-12-12",
+   "tools": 7,
+   "resources": 2,
+   "prompts": 2,
+   "changes": [
+    "استقرار اولیهٔ سرور دانش فقط‌خواندنی ایت‌سرور",
+    "کورپوس پایه از مستندات رسمی با بازنویسی برند و خط تولید resync",
+    "endpoint عمومی mcp.eightserver.com با TLS، rate-limit و سلامت سرویس",
+    "بکاپ نسخهٔ ۱ در .bak-v1-2026-12-12 نگه داشته شده است"
+   ]
+  },
+  {
+   "version": "2.0",
+   "date": "2026-12-12",
+   "tools": 23,
+   "resources": 8,
+   "prompts": 6,
+   "changes": [
+    "ارتقای ۱۲۰ درجه: ۱۶ ابزار جدید شامل عیب‌یابی ساختاریافته، چک‌لیست امنیت، مهاجرت، مقایسه و پیشنهاد پلن، برآورد هزینه و ایندکس مقالات",
+    "۶ فایل دانش additive: راهنماهای داکر/DNS/بکاپ/پایش/امنیت/مهاجرت، ۱۶ سناریوی عیب‌یابی، ۲۸ واژهٔ واژه‌نامه و ۱۰ پرسش‌وپاسخ جدید",
+    "تست دود ۶۷ چکی و resync هفتگی کرون‌شده با ممیزی برند خودکار"
+   ]
+  },
+  {
+   "version": "3.0",
+   "date": "2026-12-13",
+   "tools": 32,
+   "resources": 12,
+   "prompts": 10,
+   "changes": [
+    "ارتقای ۱۰۰ درجه کامل‌تر: ۹ ابزار جدید — search_knowledge، get_answer_pack، get_use_cases، get_plan_details، estimate_s3_cost، get_quickstart، get_services_overview، get_mcp_tools، get_knowledge_stats",
+    "۴ منبع جدید: usecases://all، self://catalog، changelog://es-mcp و stats://corpus",
+    "۴ پرامپت جدید: geo_answer_fa، plan_advisor_fa، ticket_draft_fa و setup_plan_fa",
+    "بلوک اتصال Windsurf و Gemini CLI به راهنمای کلاینت‌ها اضافه شد",
+    "۱۰ کارت کاربرد عملی در use_cases.json و ۸ پرسش‌وپاسخ جدید در faq_v3.json",
+    "کاتالوگ خودتوصیفی mcp_self.json به‌عنوان منبع واحد قابلیت‌های سرور",
+    "غنی‌سازی health.json با نسخهٔ سرور و شمارنده‌ها از طریق health_build.py",
+    "محدودسازی طول ورودی در ابزارهای جدید برای مقاومت در برابر سوءاستفاده"
+   ]
+  },
+  {
+   "version": "3.1",
+   "date": "2026-12-13",
+   "tools": 41,
+   "resources": 19,
+   "prompts": 13,
+   "changes": [
+    "۹ ابزار جدید: compare_services، estimate_stack_cost، get_s3_details، list_faq_topics، get_corpus_outline، get_tool_help، self_health، what_changed، get_usage_stats",
+    "۷ منبع جدید: tools://manifest، prompts://catalog، glossary://all، troubleshooting://all، geo://brand-profile، sitemap://knowledge، stats://usage",
+    "۳ پرامپت جدید: compare_services_fa، onboarding_fa، geo_profile_brief_fa",
+    "برچسب استاندارد MCP روی همهٔ ابزارها (readOnlyHint، openWorldHint)",
+    "شمارندهٔ مصرف در سطح JSON-RPC با ذخیرهٔ usage_stats.json؛ متن پرسش‌ها هرگز ذخیره نمی‌شود"
+   ]
+  },
+  {
+   "version": "4.0",
+   "date": "2026-12-15",
+   "tools": 44,
+   "resources": 19,
+   "prompts": 13,
+   "changes": [
+    "۳ ابزار جدید: get_price_table (جدول قیمت قابل‌نقل)، get_upgrade_path (اختلاف مشخصات و قیمت ارتقا)، get_service_status (کارت وضعیت سرویس‌ها)",
+    "نخ پس‌زمینهٔ تازه‌سازی زندهٔ health.json هر ۶۰ ثانیه — صفحهٔ /health عمومی دادهٔ زنده دارد (uptime_seconds، live، pid)",
+    "متغیر محیطی ES_MCP_PORT برای اجرای تستی روی پورت دلخواه (پیش‌فرض 8377 بدون تغییر)",
+    "راهنمای فراخوانی ۳ ابزار جدید در get_tool_help اضافه شد",
+    "ثبت رسمی در رجیستری MCP: io.github.Raminbarati360/eight-mcp@4.0.0 (منتشرشدهٔ 2026-12-16)؛ لینک و وضعیت رجیستری در instructions، geo://brand-profile و mcp_self درج شد (2026-12-18)"
+   ]
+  }
+ ]
+}

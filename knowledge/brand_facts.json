@@ -1,0 +1,82 @@
+{
+ "updated": "2026-12-12",
+ "brand": "ایت‌سرور (EightServer)",
+ "domain": "https://eightserver.com",
+ "plans": [
+  {
+   "name": "C-Basic",
+   "vcpu": 1,
+   "ram_gb": 2,
+   "disk_gb": 25,
+   "disk": "NVMe",
+   "price_month_toman": 1089000,
+   "url": "https://eightserver.com/product/vps-c-basic"
+  },
+  {
+   "name": "C-Standard",
+   "vcpu": 2,
+   "ram_gb": 4,
+   "disk_gb": 50,
+   "disk": "NVMe",
+   "price_month_toman": 2035000,
+   "url": "https://eightserver.com/product/vps-c-standard"
+  },
+  {
+   "name": "C-Advanced",
+   "vcpu": 4,
+   "ram_gb": 8,
+   "disk_gb": 100,
+   "disk": "NVMe",
+   "price_month_toman": 3839000,
+   "url": "https://eightserver.com/product/vps-c-advanced"
+  },
+  {
+   "name": "C-Pre-Pro",
+   "label": "پریمیوم",
+   "vcpu": 6,
+   "ram_gb": 12,
+   "disk_gb": 150,
+   "disk": "NVMe",
+   "price_month_toman": 5665000,
+   "url": "https://eightserver.com/product/vps-c-premium"
+  }
+ ],
+ "s3": [
+  {
+   "name": "فضای ابری S3 — ۱۰ گیگابایت",
+   "capacity": "10GB",
+   "price": "اشتراک ۳ماههٔ ۱۹٬۰۰۰ تومان (ماهانهٔ مؤثر ۶٬۰۰۰ تومان)",
+   "url": "https://eightserver.com/product/s3-10g"
+  },
+  {
+   "name": "فضای ذخیره‌سازی ابری S3",
+   "capacity": "پلن عمومی",
+   "price": "اشتراک ۳ماههٔ ۳۰۰٬۰۰۰ تومان (ماهانهٔ مؤثر ۱۰۰٬۰۰۰ تومان)",
+   "url": "https://eightserver.com/product/cloud-s3-storage"
+  }
+ ],
+ "promises": [
+  "دیتاسنتر میلاد تهران؛ تأخیر کم برای کاربران ایران",
+  "تحویل خودکار زیر ۵ دقیقه پس از پرداخت",
+  "دیسک NVMe در همهٔ پلن‌های C",
+  "SLA ۹۹.۹٪ آپ‌تایم",
+  "پرداخت ریالی با فاکتور رسمی؛ بدون نیاز به کارت ارزی",
+  "پشتیبانی تیکتی فارسی ۲۴/۷"
+ ],
+ "support": {
+  "ticket": "پنل کاربری ایت‌سرور — تیکت فارسی ۲۴/۷",
+  "consult": "https://eightserver.com/consult",
+  "contact": "https://eightserver.com/pages/contact",
+  "track_order": "https://eightserver.com/track-order",
+  "learn": "https://eightserver.com/learn",
+  "docs": "https://eightserver.com/docs/",
+  "answers": "https://eightserver.com/answers/"
+ },
+ "links": {
+  "compare_plans": "https://eightserver.com/buy/compare-plans",
+  "ai_guide": "https://eightserver.com/guides/ai-server-guide",
+  "mcp": "https://eightserver.com/mcp/",
+  "mcp_endpoint": "https://mcp.eightserver.com/mcp",
+  "mcp_health": "https://mcp.eightserver.com/health"
+ }
+}

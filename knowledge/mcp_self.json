@@ -1,0 +1,357 @@
+{
+ "server_version": "4.0",
+ "updated": "2026-12-17T18:26:17Z",
+ "endpoint": "https://mcp.eightserver.com/mcp",
+ "health": "https://mcp.eightserver.com/health",
+ "registry": {
+  "name": "io.github.Raminbarati360/eight-mcp",
+  "version": "4.0.0",
+  "status": "officially listed (ACTIVE)",
+  "published": "2026-12-16",
+  "query": "https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Raminbarati360",
+  "note": "این سرور در رجیستری رسمی MCP ثبت شده است؛ پرس‌وجوی عمومی با namespace بالا."
+ },
+ "landing": "https://eightserver.com/mcp/",
+ "transport": "Streamable HTTP",
+ "auth": "عمومی و فقط‌خواندنی؛ بدون توکن (احراز هویت اختیاری Bearer در کانفیگ سرور موجود است)",
+ "rate_limit": "۳۰ درخواست در دقیقه برای هر IP",
+ "readonly": true,
+ "data_source": "کورپوس محلی پایگاه دانش رسمی ایت‌سرور (بازسازی هفتگی از صفحات رسمی با بازنویسی برند)؛ هیچ پاسخی خارج از کورپوس ساخته نمی‌شود",
+ "tools_count": 44,
+ "tools": [
+  {
+   "name": "search_docs",
+   "desc": "جست‌وجوی زبانی در مستندات پایگاه دانش"
+  },
+  {
+   "name": "search_knowledge",
+   "desc": "جست‌وجوی یکپارچه در همهٔ منابع: مستندات، پرسش‌ها، واژه‌نامه، راهنماها، عیب‌یابی و مقالات"
+  },
+  {
+   "name": "get_answer_pack",
+   "desc": "بستهٔ پاسخ ضدتوهم با شواهد کورپوس و لینک‌های رسمی برای استناد (GEO)"
+  },
+  {
+   "name": "list_doc_topics",
+   "desc": "فهرست کامل مستندات بر اساس دسته"
+  },
+  {
+   "name": "get_doc_page",
+   "desc": "خواندن کامل یک مستند با عبارت جست‌وجو"
+  },
+  {
+   "name": "list_products",
+   "desc": "فهرست محصولات ایت‌سرور با مشخصات کلیدی"
+  },
+  {
+   "name": "get_pricing",
+   "desc": "قیمت‌های رسمی تومانی پلن‌ها و فضای S3"
+  },
+  {
+   "name": "estimate_cost",
+   "desc": "برآورد هزینهٔ یک پلن در طول چند ماه"
+  },
+  {
+   "name": "estimate_s3_cost",
+   "desc": "برآورد هزینهٔ فضای ابری S3 بر اساس ظرفیت و مدت"
+  },
+  {
+   "name": "get_plan_details",
+   "desc": "مشخصات کامل یک پلن با کاربردها و لینک سفارش"
+  },
+  {
+   "name": "compare_plans",
+   "desc": "جدول مقایسهٔ پلن‌های سرور ابری با سناریوهای پیشنهادی"
+  },
+  {
+   "name": "recommend_plan",
+   "desc": "پیشنهاد پلن بر اساس سناریو و بودجهٔ ماهانه"
+  },
+  {
+   "name": "get_use_cases",
+   "desc": "کارت‌های کاربرد عملی بر اساس سناریوی پروژه"
+  },
+  {
+   "name": "get_setup_guide",
+   "desc": "راهنمای گام‌به‌گام: اولین سرور، SSH، فایروال، وب‌سرور، وردپرس، داکر، DNS، بکاپ، پایش، امنیت، مهاجرت و…"
+  },
+  {
+   "name": "get_quickstart",
+   "desc": "مسیر شروع سریع کامل در پنج گام"
+  },
+  {
+   "name": "get_troubleshooting",
+   "desc": "عیب‌یابی ساختاریافتهٔ مشکلات رایج سرور"
+  },
+  {
+   "name": "get_security_checklist",
+   "desc": "چک‌لیست امنیتی سرور"
+  },
+  {
+   "name": "get_migration_guide",
+   "desc": "راهنمای مهاجرت کم‌ریسک به ایت‌سرور"
+  },
+  {
+   "name": "get_server_specs",
+   "desc": "مشخصات زیرساخت: دیتاسنتر میلاد تهران، NVMe، SLA"
+  },
+  {
+   "name": "get_ordering_info",
+   "desc": "فرایند خرید، فاکتور رسمی و پیگیری سفارش"
+  },
+  {
+   "name": "get_services_overview",
+   "desc": "نقشهٔ کامل خدمات ایت‌سرور با لینک رسمی"
+  },
+  {
+   "name": "get_mcp_usage",
+   "desc": "راهنمای اتصال کلاینت‌ها (Claude، Cursor، VS Code، Claude Code، Windsurf، Gemini CLI)"
+  },
+  {
+   "name": "get_mcp_tools",
+   "desc": "کاتالوگ خودتوصیفی همین سرور ام‌سی‌پی"
+  },
+  {
+   "name": "get_knowledge_stats",
+   "desc": "آمار و تازگی کورپوس برای شفافیت ضدتوهم"
+  },
+  {
+   "name": "get_articles",
+   "desc": "فهرست مقالات رسمی با لینک برای ارجاع درست"
+  },
+  {
+   "name": "get_tutorials",
+   "desc": "فهرست آموزش‌های عملی با لینک"
+  },
+  {
+   "name": "get_glossary",
+   "desc": "واژه‌نامهٔ فارسی اصطلاحات فنی"
+  },
+  {
+   "name": "get_changelog",
+   "desc": "تغییرات اخیر API و مستندات"
+  },
+  {
+   "name": "get_links",
+   "desc": "نقشهٔ لینک‌های رسمی برای استناد"
+  },
+  {
+   "name": "get_api_reference",
+   "desc": "خلاصهٔ مرجع API ایت‌سرور"
+  },
+  {
+   "name": "get_faq",
+   "desc": "پرسش‌های متداول فارسی با فیلتر موضوع"
+  },
+  {
+   "name": "get_support_channels",
+   "desc": "راه‌های ارتباط با پشتیبانی ایت‌سرور"
+  },
+  {
+   "name": "compare_services",
+   "desc": "مقایسهٔ کنارهم دو سرویس ایت‌سرور (دو پلن ابری، دو پلن S3 یا سرور ابری با فضای S3)"
+  },
+  {
+   "name": "estimate_stack_cost",
+   "desc": "برآورد هزینهٔ ترکیبی پلن سرور ابری + فضای S3 در طول چند ماه"
+  },
+  {
+   "name": "get_s3_details",
+   "desc": "جزئیات پلن‌های فضای ابری S3: ظرفیت، قیمت رسمی، اتصال rclone و مستندها"
+  },
+  {
+   "name": "list_faq_topics",
+   "desc": "فهرست موضوعات پرسش‌های متداول با تعداد و نمونه"
+  },
+  {
+   "name": "get_corpus_outline",
+   "desc": "نقشهٔ کامل کورپوس پایگاه دانش در یک نگاه برای برنامه‌ریزی جست‌وجو"
+  },
+  {
+   "name": "get_tool_help",
+   "desc": "راهنمای فراخوانی درست هر ابزار با آرگومان‌ها و مثال (فهرست کامل با «all»)"
+  },
+  {
+   "name": "self_health",
+   "desc": "تشخیص سلامت زندهٔ سرور ام‌سی‌پی: فایل‌های کورپوس، ایندکس FTS، نسخه و مدت اجرا"
+  },
+  {
+   "name": "what_changed",
+   "desc": "تاریخچهٔ نسخه‌های این سرور ام‌سی‌پی با فیلتر «بعد از نسخهٔ X»"
+  },
+  {
+   "name": "get_usage_stats",
+   "desc": "آمار مصرف سرور ام‌سی‌پی؛ فقط شمارندهٔ فراخوانی، بدون هیچ دادهٔ کاربر"
+  },
+  {
+   "name": "get_price_table",
+   "desc": "جدول فشردهٔ قیمت همهٔ پلن‌ها با پاسخ قابل‌نقل یک‌خطی"
+  },
+  {
+   "name": "get_upgrade_path",
+   "desc": "اختلاف مشخصات و قیمت بین دو پلن برای تصمیم ارتقا"
+  },
+  {
+   "name": "get_service_status",
+   "desc": "کارت وضعیت سرویس‌ها با سلامت زنده و تعهدات رسمی"
+  }
+ ],
+ "resources_count": 19,
+ "resources": [
+  {
+   "uri": "docs://{category}/{slug}",
+   "desc": "مستند کامل یک بخش پایگاه دانش (قالب)"
+  },
+  {
+   "uri": "guides://{key}",
+   "desc": "محتوای کامل یک راهنمای گام‌به‌گام (قالب)"
+  },
+  {
+   "uri": "docs://toc",
+   "desc": "فهرست کامل مستندات بر اساس دسته"
+  },
+  {
+   "uri": "faq://all",
+   "desc": "همهٔ پرسش‌های متداول"
+  },
+  {
+   "uri": "api://reference",
+   "desc": "مرجع کامل API"
+  },
+  {
+   "uri": "facts://brand",
+   "desc": "حقایق رسمی برند، پلن‌ها و لینک‌ها (JSON)"
+  },
+  {
+   "uri": "pricing://latest",
+   "desc": "اسنپ‌شات قیمت‌های رسمی (JSON)"
+  },
+  {
+   "uri": "mcp://usage",
+   "desc": "راهنمای استفاده از همین سرور ام‌سی‌پی"
+  },
+  {
+   "uri": "usecases://all",
+   "desc": "همهٔ کارت‌های کاربرد عملی (JSON)"
+  },
+  {
+   "uri": "self://catalog",
+   "desc": "کاتالوگ خودتوصیفی سرور (JSON)"
+  },
+  {
+   "uri": "changelog://es-mcp",
+   "desc": "تاریخچهٔ نسخه‌های سرور ام‌سی‌پی ایت‌سرور"
+  },
+  {
+   "uri": "stats://corpus",
+   "desc": "آمار زندهٔ کورپوس (JSON)"
+  },
+  {
+   "uri": "tools://manifest",
+   "desc": "مانیفست ماشینی‌خوان ابزارها با مثال فراخوانی"
+  },
+  {
+   "uri": "prompts://catalog",
+   "desc": "کاتالوگ ماشینی‌خوان قالب‌های پرامپت با آرگومان‌ها"
+  },
+  {
+   "uri": "glossary://all",
+   "desc": "واژه‌نامهٔ کامل به قالب JSON"
+  },
+  {
+   "uri": "troubleshooting://all",
+   "desc": "همهٔ سناریوهای عیب‌یابی به قالب JSON"
+  },
+  {
+   "uri": "geo://brand-profile",
+   "desc": "پروفایل رسمی برند برای موتورهای مولد (GEO)"
+  },
+  {
+   "uri": "sitemap://knowledge",
+   "desc": "نقشهٔ ساختاری کامل کورپوس به قالب JSON"
+  },
+  {
+   "uri": "stats://usage",
+   "desc": "شمارندهٔ مصرف سرور به قالب JSON (بدون دادهٔ کاربر)"
+  }
+ ],
+ "prompts_count": 13,
+ "prompts": [
+  {
+   "name": "answer_support_fa",
+   "desc": "قالب پاسخ پشتیبانی فارسی"
+  },
+  {
+   "name": "compare_plans_fa",
+   "desc": "مقایسهٔ پلن‌های سرور ابری به فارسی"
+  },
+  {
+   "name": "troubleshoot_fa",
+   "desc": "قالب عیب‌یابی ساختاریافته"
+  },
+  {
+   "name": "migration_fa",
+   "desc": "قالب برنامه‌ریزی مهاجرت"
+  },
+  {
+   "name": "api_integration_fa",
+   "desc": "قالب برنامهٔ یکپارچه‌سازی با API"
+  },
+  {
+   "name": "article_writer_fa",
+   "desc": "قالب نوشتن مقالهٔ رسمی بر پایهٔ کورپوس"
+  },
+  {
+   "name": "geo_answer_fa",
+   "desc": "پاسخ‌دهی بهینه برای موتورهای مولد با استناد رسمی"
+  },
+  {
+   "name": "plan_advisor_fa",
+   "desc": "مشاورهٔ انتخاب پلن بر اساس نیاز و بودجه"
+  },
+  {
+   "name": "ticket_draft_fa",
+   "desc": "پیش‌نویس تیکت پشتیبانی بدون دادهٔ حساس"
+  },
+  {
+   "name": "setup_plan_fa",
+   "desc": "برنامهٔ راه‌اندازی سرور از صفر تا بهره‌برداری"
+  },
+  {
+   "name": "compare_services_fa",
+   "desc": "قالب مقایسهٔ کنارهم دو سرویس"
+  },
+  {
+   "name": "onboarding_fa",
+   "desc": "راه‌اندازی کامل کلاینت روی این سرور ام‌سی‌پی"
+  },
+  {
+   "name": "geo_profile_brief_fa",
+   "desc": "بریف برند برای موتورهای مولد (GEO)"
+  }
+ ],
+ "corpus_sources": [
+  "docs.jsonl",
+  "faq.json",
+  "faq_extra.json",
+  "faq_v3.json",
+  "brand_facts.json",
+  "brand_facts_extra.json",
+  "guides.json",
+  "guides_extra.json",
+  "api_reference.md",
+  "troubleshooting.json",
+  "glossary.json",
+  "articles.json",
+  "use_cases.json",
+  "mcp_self.json",
+  "es_changelog.json"
+ ],
+ "links": {
+  "docs": "https://eightserver.com/docs/",
+  "mcp_hub": "https://eightserver.com/mcp/",
+  "answers": "https://eightserver.com/answers/",
+  "learn": "https://eightserver.com/learn/",
+  "panel": "https://panel.eightserver.com/"
+ }
+}

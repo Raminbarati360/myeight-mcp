@@ -1,0 +1,13 @@
+{
+  "article_words": 2580,
+  "sections": 10,
+  "faq": 8,
+  "tools_in_docs_page": 41,
+  "hub_articles_after": 12,
+  "files": [
+    "art12-mcp-in-practice.json",
+    "docs-mcp-tools.json",
+    "hub-updated.json",
+    "mcp-in-practice.md"
+  ]
+}

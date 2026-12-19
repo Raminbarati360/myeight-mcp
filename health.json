@@ -1,0 +1,19 @@
+{
+ "status": "ok",
+ "server_version": "4.0",
+ "corpus_version": "12bd6a7b28d299f3",
+ "tools": 44,
+ "resources": 19,
+ "prompts": 13,
+ "docs_rows": 50,
+ "faq_count": 30,
+ "guides_count": 16,
+ "troubleshooting_scenarios": 16,
+ "glossary_terms": 28,
+ "articles_indexed": 53,
+ "use_cases": 10,
+ "updated": "2026-12-19T17:54:24Z",
+ "live": true,
+ "uptime_seconds": 126007,
+ "pid": 4181437
+}

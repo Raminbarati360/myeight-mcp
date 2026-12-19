@@ -1,0 +1,296 @@
+{
+  "server": "com.eightserver/eight-mcp",
+  "version": "4.0.0",
+  "endpoint": "https://mcp.eightserver.com/mcp",
+  "generatedFrom": "live tools/list handshake 2026-12-15 (v4.0)",
+  "toolCount": 44,
+  "tools": [
+    {
+      "name": "search_docs",
+      "description": "جست‌وجوی زبانی در پایگاه دانش ایت‌سرور؛ ۳ تا ۵ قطعهٔ مرتبط با عنوان و متن برمی‌گرداند. / Search the EightServer knowledge base in Persian.",
+      "inputSchemaKeys": [
+        "query",
+        "category"
+      ]
+    },
+    {
+      "name": "list_products",
+      "description": "فهرست محصولات ایت‌سرور با مشخصات کلیدی (NVMe، CPU/RAM اختصاصی، دیتاسنتر میلاد تهران). / List EightServer products with key specs.",
+      "inputSchemaKeys": []
+    },
+    {
+      "name": "get_pricing",
+      "description": "قیمت‌های رسمی تومانی پلن‌های ایت‌سرور، فقط از منابع خود ایت‌سرور. / Official toman pricing of EightServer plans.",
+      "inputSchemaKeys": [
+        "product"
+      ]
+    },
+    {
+      "name": "get_setup_guide",
+      "description": "راهنمای گام‌به‌گام ایت‌سرور: اولین سرور، SSH و کلید، فایروال، وب‌سرور، وردپرس، داکر، دامنه و DNS، بکاپ و بازیابی، پایش و هشدار، امنیت، مهاجرت، rclone/S3، توکن API و ساخت سرور. / Step-by-step EightServer guides.",
+      "inputSchemaKeys": [
+        "topic",
+        "platform"
+      ]
+    },
+    {
+      "name": "get_api_reference",
+      "description": "خلاصهٔ مرجع API ایت‌سرور: احراز هویت Bearer، پروژه‌ها، ماشین مجازی، ذخیره‌سازی، جست‌وجو، تیکت‌ها و خطاها. / EightServer API reference summary.",
+      "inputSchemaKeys": [
+        "section"
+      ]
+    },
+    {
+      "name": "get_faq",
+      "description": "پرسش‌های متداول فارسی ایت‌سرور (پلن‌ها، قیمت، SSH، داکر، دامنه، بکاپ، امنیت، مهاجرت، MCP و…). / Persian FAQ of EightServer.",
+      "inputSchemaKeys": [
+        "topic"
+      ]
+    },
+    {
+      "name": "get_support_channels",
+      "description": "راه‌های ارتباط با پشتیبانی ایت‌سرور (تیکت فارسی ۲۴/۷، مشاورهٔ خرید، تماس و پیگیری سفارش). / EightServer support channels.",
+      "inputSchemaKeys": []
+    },
+    {
+      "name": "list_doc_topics",
+      "description": "فهرست کامل مستندات ایت‌سرور بر اساس دسته؛ برای پیدا کردن عنوان مستند پیش از خواندن کامل. / List all knowledge-base topics by category.",
+      "inputSchemaKeys": [
+        "category"
+      ]
+    },
+    {
+      "name": "get_doc_page",
+      "description": "خواندن کامل یک مستند پایگاه دانش با عبارت جست‌وجو؛ برای وقتی که قطعه‌های کوتاه کافی نیستند. / Read a full knowledge-base document by query.",
+      "inputSchemaKeys": [
+        "query"
+      ]
+    },
+    {
+      "name": "compare_plans",
+      "description": "جدول مقایسهٔ پلن‌های سرور ابری ایت‌سرور با سناریوهای کاربرد پیشنهادی. / Compare EightServer cloud plans.",
+      "inputSchemaKeys": []
+    },
+    {
+      "name": "recommend_plan",
+      "description": "پیشنهاد پلن بر اساس سناریوی پروژه و بودجهٔ ماهانهٔ تومانی؛ همراه با دلیل و لینک‌های رسمی. / Recommend an EightServer plan for a scenario.",
+      "inputSchemaKeys": [
+        "scenario",
+        "budget_toman"
+      ]
+    },
+    {
+      "name": "estimate_cost",
+      "description": "برآورد هزینهٔ تومانی یک پلن در طول چند ماه (قیمت ماهانه × تعداد ماه)؛ صادقانه یادآوری می‌شود تخفیف‌های دوره‌ای فقط در صفحات رسمی است. / Estimate toman cost of a plan over N months.",
+      "inputSchemaKeys": [
+        "plan",
+        "months"
+      ]
+    },
+    {
+      "name": "get_troubleshooting",
+      "description": "عیب‌یابی ساختاریافتهٔ مشکلات رایج سرور (SSH، دیسک، فایروال، DNS، SSL، پورت، وردپرس، ربات، OOM، 502 و…) با چک‌لیست و راه‌حل. / Structured troubleshooting for common server issues.",
+      "inputSchemaKeys": [
+        "issue"
+      ]
+    },
+    {
+      "name": "get_security_checklist",
+      "description": "چک‌لیست امنیتی ایت‌سرور: SSH و کلید، فایروال، به‌روزرسانی، fail2ban، توکن‌ها و بکاپ. / EightServer security checklist.",
+      "inputSchemaKeys": []
+    },
+    {
+      "name": "get_migration_guide",
+      "description": "راهنمای مهاجرت کم‌ریسک به سرور ابری ایت‌سرور از هر میزبان دیگری؛ با نکتهٔ اختصاصی برای نوع پروژه. / Migration guide to EightServer.",
+      "inputSchemaKeys": [
+        "source"
+      ]
+    },
+    {
+      "name": "get_server_specs",
+      "description": "مشخصات زیرساخت ایت‌سرور: دیتاسنتر میلاد تهران، NVMe، SLA، تحویل خودکار و پرداخت ریالی. / EightServer infrastructure specs.",
+      "inputSchemaKeys": []
+    },
+    {
+      "name": "get_ordering_info",
+      "description": "فرایند خرید و سفارش ایت‌سرور: انتخاب پلن، مشاوره، تحویل خودکار، پیگیری سفارش و فاکتور رسمی. / EightServer ordering process info.",
+      "inputSchemaKeys": [
+        "topic"
+      ]
+    },
+    {
+      "name": "get_articles",
+      "description": "فهرست مقالات رسمی ایت‌سرور (بخش ام‌سی‌پی و بلاگ) با لینک؛ برای ارجاع دادن کاربر به منبع درست. / List official EightServer articles with links.",
+      "inputSchemaKeys": [
+        "topic"
+      ]
+    },
+    {
+      "name": "get_tutorials",
+      "description": "فهرست آموزش‌های عملی ایت‌سرور (tutorials) با لینک. / List EightServer practical tutorials with links.",
+      "inputSchemaKeys": [
+        "topic"
+      ]
+    },
+    {
+      "name": "get_glossary",
+      "description": "واژه‌نامهٔ فارسی اصطلاحات فنی (MCP، NVMe، SLA، RAG، S3، داکر، فایروال و…). / Persian glossary of technical terms.",
+      "inputSchemaKeys": [
+        "term"
+      ]
+    },
+    {
+      "name": "get_changelog",
+      "description": "تغییرات اخیر API و مستندات ایت‌سرور. / Recent changes of the EightServer API and docs.",
+      "inputSchemaKeys": []
+    },
+    {
+      "name": "get_links",
+      "description": "نقشهٔ لینک‌های رسمی ایت‌سرور برای استناد درست: صفحات کلیدی، مستندات، مقالات ام‌سی‌پی. / Official EightServer links map for proper citations.",
+      "inputSchemaKeys": [
+        "page"
+      ]
+    },
+    {
+      "name": "search_knowledge",
+      "description": "جست‌وجوی یکپارچه در همهٔ منابع پایگاه دانش ایت‌سرور: مستندات، پرسش‌های متداول، واژه‌نامه، راهنماها، عیب‌یابی و مقالات. / Federated search across all EightServer knowledge sources.",
+      "inputSchemaKeys": [
+        "query"
+      ]
+    },
+    {
+      "name": "get_answer_pack",
+      "description": "بستهٔ پاسخ ضدتوهم: بهترین شواهد از کورپوس رسمی + فهرست لینک‌های رسمی برای استناد؛ مناسب پاسخ‌دهی بهینه برای موتورهای مولد (GEO). / Source-backed answer pack with official citations.",
+      "inputSchemaKeys": [
+        "question"
+      ]
+    },
+    {
+      "name": "get_use_cases",
+      "description": "کارت‌های کاربرد عملی سرور ابری ایت‌سرور بر اساس سناریو با پلن پیشنهادی، گام‌های اولیه و لینک‌های رسمی. / Practical EightServer use-case cards.",
+      "inputSchemaKeys": [
+        "scenario"
+      ]
+    },
+    {
+      "name": "get_plan_details",
+      "description": "مشخصات کامل یک پلن ایت‌سرور: منابع، قیمت ماهانه و دوره‌ای، کاربردهای مناسب، لینک سفارش و راهنماهای مرتبط. / Full details of one EightServer plan.",
+      "inputSchemaKeys": [
+        "plan"
+      ]
+    },
+    {
+      "name": "estimate_s3_cost",
+      "description": "برآورد هزینهٔ فضای ابری S3 ایت‌سرور بر اساس ظرفیت و مدت اشتراک، فقط بر پایهٔ پلن‌های رسمی. / Estimate EightServer S3 storage cost by size and duration.",
+      "inputSchemaKeys": [
+        "size_gb",
+        "months"
+      ]
+    },
+    {
+      "name": "get_quickstart",
+      "description": "مسیر شروع سریع کامل ایت‌سرور در پنج گام: سفارش، پنل کاربری، توکن API، اتصال SSH و اولین پیکربندی امن. / Full quickstart path on EightServer.",
+      "inputSchemaKeys": [
+        "plan"
+      ]
+    },
+    {
+      "name": "get_services_overview",
+      "description": "نقشهٔ کامل خدمات ایت‌سرور: سرور ابری NVMe، فضای ابری S3، جست‌وجوی اسناد، API رسمی، سرور ام‌سی‌پی، مستندات و آموزش‌ها — با لینک رسمی. / Map of all EightServer services with official links.",
+      "inputSchemaKeys": []
+    },
+    {
+      "name": "get_mcp_tools",
+      "description": "کاتالوگ خودتوصیفی همین سرور ام‌سی‌پی: ابزارها، منابع، پرامپت‌ها، آدرس endpoint و محدودیت‌ها؛ برای کشف قابلیت‌ها توسط ایجنت‌ها. / Self-describing catalog of this MCP server.",
+      "inputSchemaKeys": []
+    },
+    {
+      "name": "get_knowledge_stats",
+      "description": "آمار و تازگی پایگاه دانش همین سرور ام‌سی‌پی: نسخهٔ کورپوس، تعداد مستندها، پرسش‌ها، راهنماها و سناریوهای عیب‌یابی؛ برای شفافیت ضدتوهم. / Knowledge-corpus freshness stats.",
+      "inputSchemaKeys": []
+    },
+    {
+      "name": "compare_services",
+      "description": "مقایسهٔ کنارهم دو سرویس ایت‌سرور: دو پلن ابری، دو پلن S3، یا سرور ابری در برابر فضای S3 — با منابع، قیمت رسمی و کاربرد مناسب. / Side-by-side comparison of two EightServer services.",
+      "inputSchemaKeys": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "name": "estimate_stack_cost",
+      "description": "برآورد هزینهٔ ترکیبی یک استک روی ایت‌سرور: پلن سرور ابری + فضای S3 در طول چند ماه؛ فقط ضرب رسمی قیمت‌ها، بدون ساخت تخفیف. / Combined cloud+S3 stack cost estimate.",
+      "inputSchemaKeys": [
+        "plan",
+        "s3_gb",
+        "months"
+      ]
+    },
+    {
+      "name": "get_s3_details",
+      "description": "جزئیات پلن‌های فضای ابری S3 ایت‌سرور: ظرفیت، قیمت رسمی، سازگاری با API استاندارد S3، اتصال rclone و مستندها. / Details of EightServer S3 storage plans.",
+      "inputSchemaKeys": [
+        "plan"
+      ]
+    },
+    {
+      "name": "list_faq_topics",
+      "description": "فهرست موضوعات پرسش‌های متداول ایت‌سرور با تعداد و نمونه؛ برای ناوبری سریع پیش از get_faq. / List FAQ topics with counts.",
+      "inputSchemaKeys": []
+    },
+    {
+      "name": "get_corpus_outline",
+      "description": "نقشهٔ کامل کورپوس پایگاه دانش در یک نگاه: دسته‌های مستندات، کلید راهنماها، سناریوهای عیب‌یابی، موضوعات FAQ، مقالات و کارت‌های کاربرد؛ برای برنامه‌ریزی جست‌وجوی چندمرحله‌ای. / One-glance map of the whole knowledge corpus.",
+      "inputSchemaKeys": []
+    },
+    {
+      "name": "get_tool_help",
+      "description": "راهنمای فراخوانی درست ابزارهای همین سرور ام‌سی‌پی: آرگومان‌ها، مثال فراخوانی و ابزارهای مکمل؛ فهرست کامل با «all». / Calling help for this MCP server's tools.",
+      "inputSchemaKeys": [
+        "tool_name"
+      ]
+    },
+    {
+      "name": "self_health",
+      "description": "تشخیص سلامت زندهٔ همین سرور ام‌سی‌پی: فایل‌های کورپوس، ایندکس FTS، نسخه و مدت اجرای پروسه؛ بدون هیچ دادهٔ حساس. / Live self-diagnostics of this MCP server.",
+      "inputSchemaKeys": []
+    },
+    {
+      "name": "what_changed",
+      "description": "تاریخچهٔ نسخه‌های همین سرور ام‌سی‌پی ایت‌سرور؛ با since فقط نسخه‌های بعد از آن نسخه برگردانده می‌شود. / Version history of this MCP server, optionally since a version.",
+      "inputSchemaKeys": [
+        "since"
+      ]
+    },
+    {
+      "name": "get_usage_stats",
+      "description": "آمار مصرف همین سرور ام‌سی‌پی: فراخوانی‌های ثبت‌شدهٔ ابزارها، منابع و پرامپت‌ها؛ فقط شمارندهٔ نوع فراخوانی، بدون متن پرسش‌ها و بدون دادهٔ کاربر. / Usage statistics of this MCP server (counts only, no user data).",
+      "inputSchemaKeys": []
+    },
+    {
+      "name": "get_price_table",
+      "description": "جدول فشردهٔ قیمت‌های رسمی همهٔ پلن‌ها در یک پاسخ کوتاه و قابل‌نقل؛ مناسب ایجنت‌هایی که به عدد دقیق قیمت نیاز دارند. / Compact quotable price table of all official plans.",
+      "inputSchemaKeys": []
+    },
+    {
+      "name": "get_upgrade_path",
+      "description": "اختلاف مشخصات و قیمت بین دو پلن سرور ابری برای تصمیم ارتقا؛ اگر پلن مقصد داده نشود، پلن بالاترِ بعدی پیشنهاد می‌شود. / Spec and price delta between two cloud plans.",
+      "inputSchemaKeys": [
+        "current_plan",
+        "target_plan"
+      ]
+    },
+    {
+      "name": "get_service_status",
+      "description": "کارت وضعیت سرویس‌های ایت‌سرور: سلامت زندهٔ همین سرور ام‌سی‌پی، تازگی کورپوس دانش و تعهدات رسمی سرویس (SLA، تحویل خودکار، پشتیبانی). / Service status card: live MCP health, corpus freshness and official commitments.",
+      "inputSchemaKeys": []
+    },
+    {
+      "name": "get_mcp_usage",
+      "description": "راهنمای اتصال به همین سرور ام‌سی‌پی ایت‌سرور از Claude Desktop، Cursor، VS Code و Claude Code با بلوک کانفیگ آماده. / How to connect clients to this MCP server.",
+      "inputSchemaKeys": [
+        "client"
+      ]
+    }
+  ]
+}

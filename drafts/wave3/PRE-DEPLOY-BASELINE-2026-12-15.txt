@@ -1,0 +1,45 @@
+# PRE-DEPLOY BASELINE — es-mcp production state
+# Taken: 2026-12-15 08:36 UTC (before any wave-3 change — read-only snapshot)
+
+## Services (systemctl is-active)
+es-mcp=active  eit-mcp-bridge=active  tg-bridge=active  nginx=active
+
+## Public endpoints (HTTP status)
+https://mcp.eightserver.com/health        -> 200
+https://eightserver.com/                  -> 200
+https://eightserver.com/docs/mcp-tools    -> 200  (wave-2 page)
+https://eightserver.com/mcp/mcp-in-practice -> 200 (wave-2 article)
+https://eightserver.com/sitemap.xml       -> 200
+https://eightserver.com/bf430deba9fa8f22d99d64e9b09af8cf.txt -> 200 (IndexNow key)
+
+## Critical files
+/etc/nginx/sites-enabled/eit-site-eightserver-com.conf
+  mtime 2026-12-14 14:29:05 UTC | 60185 bytes
+/opt/eight/mcp/server/server.py
+  mtime 2026-12-13 21:40:35 UTC | 133842 bytes
+  sha256 98bcf0c6dce86aff7e5d9339f4de9ea907ded8c253027b0042799702426ad381
+
+## MCP server state
+server.py version: 3.1 | 41 tools / 19 resources / 13 prompts
+corpus_version: daafd2f7db423693
+health.json: {"status":"ok","server_version":"3.1","tools":41,...,"updated":"2026-12-13T21:38:42Z"}
+es-mcp.service: ExecStart=/opt/eight/mcp/venv/bin/python /opt/eight/mcp/server/server.py (port 8377)
+nginx mcp vhost: eit-mcp-eightserver-com.conf — /health static from /opt/eight/mcp/health.json, /mcp -> proxy 127.0.0.1:8377
+
+## Cron (ubuntu) — before wave-3 (no es-mcp monitor/backup lines yet)
+10 2 * * * /opt/eight-ops/backup-sites.sh # eight-backup-sites-daily-7d
+0 6 1 * * /opt/eight-ops/monthly-restore-test.sh
+*/10 * * * * /opt/eight-ops/build-hls.sh
+0 3 * * 0 /opt/eight-ops/backup-media.sh
+*/5 * * * * curl 127.0.0.1:3203/api/cron/notify (dashboard tg cron)
+10 3 * * * /opt/sites/site-academy/backups/auto/backup-academy.sh
+0 4 * * 0 docker builder prune
+25 3 * * * /opt/eight-ops/git-backup.sh
+35 3 * * * /opt/eshterakchi/backup-db.sh
+
+## Sizes
+/opt/eight/mcp = 124M (venv=122M, real payload ~2M)
+/opt/eight/backups = 9.9M
+
+## Zero-change proof at wave-3 staging completion
+-> re-verify: same 4 services active, same hashes/mtimes above, endpoints 200, crontab unchanged

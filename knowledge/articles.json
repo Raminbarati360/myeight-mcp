@@ -1,0 +1,385 @@
+{
+ "mcp_articles": [
+  {
+   "slug": "mcp-server-guide",
+   "title": "سرور MCP چیست و چه کاربردی برای کسب‌وکارها دارد؟",
+   "url": "https://eightserver.com/mcp/mcp-server-guide",
+   "desc": "تعریف رسمی و آناتومی MCP، تفاوت با API و RAG، مرزهای صادقانه، نگاه اقتصادی و نقشهٔ راه سه‌گامی برای کسب‌وکارها."
+  },
+  {
+   "slug": "mcp-protocol-guide",
+   "title": "پروتکل MCP چیست؟ راهنمای کامل Model Context Protocol به زبان ساده",
+   "url": "https://eightserver.com/mcp/mcp-protocol-guide",
+   "desc": "JSON-RPC 2.0، ترنسپورت Streamable HTTP، چرخهٔ نشست با پیام‌های واقعی، شِمای ابزارها، سه پرایمیتیو و نسخه‌بندی."
+  },
+  {
+   "slug": "connect-claude-cursor",
+   "title": "اتصال Claude Desktop و Cursor به سرور MCP ایت‌سرور (گام‌به‌گام)",
+   "url": "https://eightserver.com/mcp/connect-claude-cursor",
+   "desc": "کانفیگ JSON برای هر کلاینت، الگوی پرسش‌های ابزارمحور، چند سرور هم‌زمان، تست اتصال و حریم خصوصی در عمل."
+  },
+  {
+   "slug": "build-mcp-server-vps",
+   "title": "راه‌اندازی سرور MCP اختصاصی روی سرور ابری؛ راهنمای گام‌به‌گام",
+   "url": "https://eightserver.com/mcp/build-mcp-server-vps",
+   "desc": "ابزارهای واقعی با FastMCP، systemd، nginx با TLS و rate-limit، کش سمت سرور، Docker، تست خودکار و چک‌لیست انتشار."
+  },
+  {
+   "slug": "mcp-and-geo",
+   "title": "MCP و GEO: چطور برند شما در پاسخ‌های هوش مصنوعی دیده می‌شود",
+   "url": "https://eightserver.com/mcp/mcp-and-geo",
+   "desc": "آناتومی پاسخ قابل‌نقل برای مدل‌های هوش مصنوعی، دادهٔ ماشین‌خوان، llms.txt، پرامپت‌های رصد ماهانه و چک‌لیست ده‌قدمی."
+  },
+  {
+   "slug": "mcp-agents-infra",
+   "title": "نقش MCP در معماری ایجنت‌های هوش مصنوعی",
+   "url": "https://eightserver.com/mcp/mcp-agents-infra",
+   "desc": "حلقهٔ تصمیم-اجرا، الگوهای استقرار، مشاهده‌پذیری با کد، مدیریت حافظه و زمینه، چندایجنتی و مهار هزینه."
+  },
+  {
+   "slug": "mcp-security",
+   "title": "امنیت در سرورهای ام‌سی‌پی؛ از نشت داده تا مدیریت توکن",
+   "url": "https://eightserver.com/mcp/mcp-security",
+   "desc": "مدل تهدیدهای خاص LLM، ماتریس ریسک عمومی/اختصاصی، Bearer با کد nginx، بهداشت توکن، لاگ امن و واکنش به حادثه."
+  },
+  {
+   "slug": "mcp-troubleshooting",
+   "title": "عیب‌یابی سرور ام‌سی‌پی؛ خطاهای رایج اتصال و راه‌حل‌ها",
+   "url": "https://eightserver.com/mcp/mcp-troubleshooting",
+   "desc": "چک‌لیست ۶۰ ثانیه‌ای، DNS و پروکسی، backoff برای 429، کاتالوگ کامل کدهای خطا، ماتریس نشانه‌محور و تست curl."
+  },
+  {
+   "slug": "connect-python-agents",
+   "title": "اتصال ایجنت‌های پایتونی به ام‌سی‌پی؛ آموزش کامل با کد نمونه",
+   "url": "https://eightserver.com/mcp/connect-python-agents",
+   "desc": "SDK رسمی، JSON-RPC خام، OpenAI Agents SDK، حلقهٔ ایجنت مستقل از مدل، کش، تست سه‌لایه و استقرار پروداکشن."
+  },
+  {
+   "slug": "connect-vscode-copilot",
+   "title": "اتصال سرور ام‌سی‌پی به VS Code و Copilot؛ مستندات زنده در ادیتور",
+   "url": "https://eightserver.com/mcp/connect-vscode-copilot",
+   "desc": "دو روش نصب، حالت Agent و انتخاب ابزار، کانفیگ تیمی mcp.json با inputs امن، جریان کاری کامل و عیب‌یابی."
+  },
+  {
+   "slug": "mcp-use-cases",
+   "title": "کاربردهای عملی سرور ام‌سی‌پی در کار روزانه؛ ۱۲ سناریوی واقعی",
+   "url": "https://eightserver.com/mcp/mcp-use-cases",
+   "desc": "۱۲+ سناریوی پشتیبانی، فروش، توسعه، محتوا، DevOps، آموزش و مدیریت با پرامپت آماده و شاخص‌های سنجش اثر."
+  }
+ ],
+ "blog_articles": [
+  {
+   "slug": "server-what-is-how-works",
+   "title": "سرور چیست و چگونه کار می‌کند؟ راهنمای کامل مقدماتی",
+   "url": "https://eightserver.com/blog/server-what-is-how-works"
+  },
+  {
+   "slug": "cloud-vs-vps-vs-dedicated",
+   "title": "تفاوت سرور ابری، مجازی و اختصاصی؛ کدام برای شما؟",
+   "url": "https://eightserver.com/blog/cloud-vs-vps-vs-dedicated"
+  },
+  {
+   "slug": "how-to-choose-server",
+   "title": "راهنمای کامل انتخاب سرور مناسب برای پروژهٔ شما",
+   "url": "https://eightserver.com/blog/how-to-choose-server"
+  },
+  {
+   "slug": "servers-for-artificial-intelligence",
+   "title": "سرور مناسب هوش مصنوعی؛ راهنمای کامل انتخاب زیرساخت AI",
+   "url": "https://eightserver.com/blog/servers-for-artificial-intelligence"
+  },
+  {
+   "slug": "run-local-llm-ollama",
+   "title": "اجرای مدل زبانی محلی با Ollama روی سرور ابری؛ گام‌به‌گام",
+   "url": "https://eightserver.com/blog/run-local-llm-ollama"
+  },
+  {
+   "slug": "server-for-ai-image-generation",
+   "title": "تولید تصویر با هوش مصنوعی روی سرور؛ از Stable Diffusion تا APIها",
+   "url": "https://eightserver.com/blog/server-for-ai-image-generation"
+  },
+  {
+   "slug": "ai-agents-infra",
+   "title": "زیرساخت ایجنت‌های هوش مصنوعی؛ چطور یک ایجنت پایدار روی سرور اجرا کنیم؟",
+   "url": "https://eightserver.com/blog/ai-agents-infra"
+  },
+  {
+   "slug": "vector-databases-for-ai",
+   "title": "دیتابیس وکتوری چیست و چرا مغز حافظهٔ هوش مصنوعی شماست؟",
+   "url": "https://eightserver.com/blog/vector-databases-for-ai"
+  },
+  {
+   "slug": "n8n-automation-cloud-server",
+   "title": "اتوماسیون گردش‌کار با n8n روی سرور ابری",
+   "url": "https://eightserver.com/blog/n8n-automation-cloud-server"
+  },
+  {
+   "slug": "llm-inference-server-guide",
+   "title": "سرور برای اجرای مدل زبانی؛ راهنمای VRAM، CPU و حافظه",
+   "url": "https://eightserver.com/blog/llm-inference-server-guide"
+  },
+  {
+   "slug": "rag-server-architecture",
+   "title": "ساخت سیستم RAG روی سرور ابری؛ معماری کامل",
+   "url": "https://eightserver.com/blog/rag-server-architecture"
+  },
+  {
+   "slug": "ai-startup-stack",
+   "title": "زیرساخت کامل استارتاپ هوش مصنوعی؛ از پروتوتایپ تا پروداکشن",
+   "url": "https://eightserver.com/blog/ai-startup-stack"
+  },
+  {
+   "slug": "deploy-telegram-bot-vps",
+   "title": "اجرای ربات تلگرام روی سرور؛ راهنمای عملی",
+   "url": "https://eightserver.com/blog/deploy-telegram-bot-vps"
+  },
+  {
+   "slug": "wordpress-on-vps",
+   "title": "راه‌اندازی وردپرس روی سرور؛ راهنمای عملی",
+   "url": "https://eightserver.com/blog/wordpress-on-vps"
+  },
+  {
+   "slug": "docker-on-cloud-server",
+   "title": "داکر روی سرور ابری؛ راهنمای عملی",
+   "url": "https://eightserver.com/blog/docker-on-cloud-server"
+  },
+  {
+   "slug": "database-server-setup",
+   "title": "راه‌اندازی دیتابیس روی سرور؛ راهنمای عملی",
+   "url": "https://eightserver.com/blog/database-server-setup"
+  },
+  {
+   "slug": "server-monitoring-prometheus-grafana",
+   "title": "پایش سرور با Prometheus و Grafana؛ عملکرد و بهینه‌سازی",
+   "url": "https://eightserver.com/blog/server-monitoring-prometheus-grafana"
+  },
+  {
+   "slug": "ai-pipeline-cron-scheduling",
+   "title": "خط تولید هوش مصنوعی و زمان‌بندی کارها؛ آموزش عملی",
+   "url": "https://eightserver.com/blog/ai-pipeline-cron-scheduling"
+  },
+  {
+   "slug": "ai-plan-sizing-guide",
+   "title": "راهنمای انتخاب پلن برای پروژه‌های هوش مصنوعی",
+   "url": "https://eightserver.com/blog/ai-plan-sizing-guide"
+  },
+  {
+   "slug": "buy-vps-guide-1405",
+   "title": "راهنمای خرید سرور؛ سال ۱۴۰۵",
+   "url": "https://eightserver.com/blog/buy-vps-guide-1405"
+  },
+  {
+   "slug": "server-security-checklist",
+   "title": "چک‌لیست امنیت سرور",
+   "url": "https://eightserver.com/blog/server-security-checklist"
+  },
+  {
+   "slug": "cloud-vs-vps-vs-dedicated-2",
+   "title": "مقایسهٔ سرور ابری و اختصاصی برای کسب‌وکارها",
+   "url": "https://eightserver.com/blog/cloud-vs-vps-vs-dedicated"
+  }
+ ],
+ "tutorials": [
+  {
+   "slug": "ai-mobile-roadmap",
+   "title": "مسیر یادگیری ساخت اپلیکیشن موبایل با هوش مصنوعی",
+   "url": "https://eightserver.com/tutorials/ai-mobile-roadmap"
+  },
+  {
+   "slug": "web-jwt-auth-api",
+   "title": "احراز هویت JWT در وب با API",
+   "url": "https://eightserver.com/tutorials/web-jwt-auth-api"
+  },
+  {
+   "slug": "local-llm-benchmark-vllm",
+   "title": "بنچمارک مدل زبانی محلی با vLLM",
+   "url": "https://eightserver.com/tutorials/local-llm-benchmark-vllm"
+  },
+  {
+   "slug": "ai-website-cloudflare-cdn",
+   "title": "ساخت سایت با هوش مصنوعی و CDN کلودفلر",
+   "url": "https://eightserver.com/tutorials/ai-website-cloudflare-cdn"
+  },
+  {
+   "slug": "ai-mobile-publish-and-cdn",
+   "title": "انتشار اپلیکیشن موبایل و توزیع با CDN",
+   "url": "https://eightserver.com/tutorials/ai-mobile-publish-and-cdn"
+  },
+  {
+   "slug": "worlds-best-servers-datacenters",
+   "title": "سرورها و دیتاسنترهای برتر دنیا؛ مقایسهٔ معماری",
+   "url": "https://eightserver.com/tutorials/worlds-best-servers-datacenters"
+  },
+  {
+   "slug": "rubika-bot-python",
+   "title": "ربات روبیکا با پایتون؛ آموزش عملی",
+   "url": "https://eightserver.com/tutorials/rubika-bot-python"
+  },
+  {
+   "slug": "python-migration-vps",
+   "title": "مهاجرت پروژهٔ پایتون به سرور مجازی",
+   "url": "https://eightserver.com/tutorials/python-migration-vps"
+  },
+  {
+   "slug": "server-incident-response",
+   "title": "مدیریت بحران و واکنش به حادثهٔ سرور",
+   "url": "https://eightserver.com/tutorials/server-incident-response"
+  },
+  {
+   "slug": "docker-gitops-simple",
+   "title": "داکر و گیت‌آپس ساده برای تیم‌های کوچک",
+   "url": "https://eightserver.com/tutorials/docker-gitops-simple"
+  },
+  {
+   "slug": "automation-etl-light",
+   "title": "اتوماسیون ETL سبک روی سرور",
+   "url": "https://eightserver.com/tutorials/automation-etl-light"
+  },
+  {
+   "slug": "mega-telegram-bot-handbook",
+   "title": "کتاب کامل ربات تلگرام مقیاس‌پذیر",
+   "url": "https://eightserver.com/tutorials/mega-telegram-bot-handbook"
+  },
+  {
+   "slug": "db-sqlite-production",
+   "title": "SQLite در پروداکشن؛ راهنمای دیتابیس",
+   "url": "https://eightserver.com/tutorials/db-sqlite-production"
+  },
+  {
+   "slug": "ops-monit-simple",
+   "title": "پایش سادهٔ سرویس‌ها با Monit",
+   "url": "https://eightserver.com/tutorials/ops-monit-simple"
+  },
+  {
+   "slug": "landing-crm-lead-form",
+   "title": "لندینگ و مدیریت سرنخ با فرم CRM",
+   "url": "https://eightserver.com/tutorials/landing-crm-lead-form"
+  },
+  {
+   "slug": "chatbot-persona-tone",
+   "title": "شخصیت و لحن در چت‌بات؛ طراحی مکالمه",
+   "url": "https://eightserver.com/tutorials/chatbot-persona-tone"
+  },
+  {
+   "slug": "media-transcode-batch",
+   "title": "تبدیل گروهی رسانه روی سرور",
+   "url": "https://eightserver.com/tutorials/media-transcode-batch"
+  },
+  {
+   "slug": "game-server-economy-plugins",
+   "title": "سرور بازی؛ اقتصاد و افزونه‌ها",
+   "url": "https://eightserver.com/tutorials/game-server-economy-plugins"
+  },
+  {
+   "slug": "email-migration-server",
+   "title": "مهاجرت ایمیل به سرور اختصاصی",
+   "url": "https://eightserver.com/tutorials/email-migration-server"
+  },
+  {
+   "slug": "compare-linux-vs-windows-vps",
+   "title": "مقایسهٔ سرور لینوکس و ویندوز",
+   "url": "https://eightserver.com/tutorials/compare-linux-vs-windows-vps"
+  }
+ ],
+ "docs_pages": [
+  {
+   "slug": "index",
+   "title": "مستندات API ایت‌سرور — نمای کلی",
+   "url": "https://eightserver.com/docs/"
+  },
+  {
+   "slug": "quickstart",
+   "title": "راهنمای شروع سریع ایت‌سرور",
+   "url": "https://eightserver.com/docs/quickstart/"
+  },
+  {
+   "slug": "authentication",
+   "title": "احراز هویت و توکن‌های ایت‌سرور",
+   "url": "https://eightserver.com/docs/authentication/"
+  },
+  {
+   "slug": "projects",
+   "title": "مدیریت پروژه‌ها در ایت‌سرور",
+   "url": "https://eightserver.com/docs/projects/"
+  },
+  {
+   "slug": "ssh-keys",
+   "title": "کلیدهای SSH در ایت‌سرور",
+   "url": "https://eightserver.com/docs/ssh-keys/"
+  },
+  {
+   "slug": "virtual-machine",
+   "title": "راهنمای ماشین مجازی ایت‌سرور",
+   "url": "https://eightserver.com/docs/virtual-machine/"
+  },
+  {
+   "slug": "storage",
+   "title": "ذخیره‌سازی و باکت ایت‌سرور",
+   "url": "https://eightserver.com/docs/storage/"
+  },
+  {
+   "slug": "search",
+   "title": "جست‌وجوی اسناد ایت‌سرور",
+   "url": "https://eightserver.com/docs/search/"
+  },
+  {
+   "slug": "s3",
+   "title": "انتقال فایل با S3 در ایت‌سرور",
+   "url": "https://eightserver.com/docs/s3/"
+  },
+  {
+   "slug": "concepts",
+   "title": "خطاها و رفتار مشترک API ایت‌سرور",
+   "url": "https://eightserver.com/docs/concepts/"
+  },
+  {
+   "slug": "reference",
+   "title": "مرجع API ایت‌سرور",
+   "url": "https://eightserver.com/docs/reference/"
+  },
+  {
+   "slug": "changelog",
+   "title": "تغییرات API و مستندات ایت‌سرور",
+   "url": "https://eightserver.com/docs/changelog/"
+  },
+  {
+   "slug": "mcp",
+   "title": "سرور ام‌سی‌پی ایت‌سرور؛ اتصال کلاینت‌ها و ابزارها",
+   "url": "https://eightserver.com/docs/mcp/"
+  }
+ ],
+ "key_pages": [
+  {
+   "title": "صفحهٔ رسمی سرور ام‌سی‌پی ایت‌سرور",
+   "url": "https://eightserver.com/mcp/"
+  },
+  {
+   "title": "مقایسهٔ پلن‌های سرور ابری",
+   "url": "https://eightserver.com/buy/compare-plans"
+  },
+  {
+   "title": "درخواست مشاورهٔ رایگان خرید",
+   "url": "https://eightserver.com/consult"
+  },
+  {
+   "title": "پیگیری سفارش",
+   "url": "https://eightserver.com/track-order"
+  },
+  {
+   "title": "تماس با ایت‌سرور",
+   "url": "https://eightserver.com/pages/contact"
+  },
+  {
+   "title": "بخش آموزش‌ها (Learn)",
+   "url": "https://eightserver.com/learn"
+  },
+  {
+   "title": "بخش پرسش‌های متداول (Answers)",
+   "url": "https://eightserver.com/answers/"
+  },
+  {
+   "title": "پنل کاربری ایت‌سرور",
+   "url": "https://panel.eightserver.com/"
+  }
+ ]
+}
