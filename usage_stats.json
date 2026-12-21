@@ -1,23 +1,23 @@
 {
  "since": "2026-12-13T21:38:43Z",
- "updated": "2026-12-20T03:25:01Z",
+ "updated": "2026-12-21T03:25:02Z",
  "privacy": "counts only; no queries, no user data",
  "counts": {
-  "initialize": 2997,
-  "tools/list": 1010,
+  "initialize": 3674,
+  "tools/list": 1237,
   "tools/call:compare_services": 7,
   "tools/call:estimate_stack_cost": 6,
   "tools/call:self_health": 6,
   "tools/call:get_tool_help": 5,
-  "resources/list": 207,
+  "resources/list": 276,
   "resources/read:geo://brand-profile": 12,
   "resources/read:tools://manifest": 8,
-  "prompts/list": 207,
+  "prompts/list": 278,
   "tools/call:get_price_table": 2,
   "tools/call:get_upgrade_path": 3,
   "tools/call:get_service_status": 1,
   "tools/call:what_changed": 7,
-  "tools/call:get_api_reference": 17,
+  "tools/call:get_api_reference": 19,
   "tools/call:search_docs": 10,
   "tools/call:__verifymcp_auth_probe_fbb19da39f8f650b__": 1,
   "tools/call:list_products": 2,
@@ -79,6 +79,7 @@
   "tools/call:get_use_cases": 1,
   "tools/call:get_security_checklist": 1,
   "tools/call:get_migration_guide": 1,
-  "tools/call:__verifymcp_auth_probe_ea6fcc59a4eb0ce2__": 1
+  "tools/call:__verifymcp_auth_probe_ea6fcc59a4eb0ce2__": 1,
+  "tools/call:__verifymcp_auth_probe_9640dcc00705067c__": 1
  }
 }
